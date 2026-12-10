@@ -4451,7 +4451,7 @@
   "gui.player_options.cancel_request": "मैत्रीची विनंती रद्द करा",
   "gui.player_options.edit_report": "तक्रार संपादित करा",
   "gui.player_options.edit_report.tooltip": "सध्याची तक्रार पुढे संपादित करा किंवा ती टाकून देऊन नवीन तयार करा.",
-  "gui.player_options.mute": "Mute",
+  "gui.player_options.mute": "मूक करा",
   "gui.player_options.mute.feedback": "%s चे चॅट संदेश लपवले जातील",
   "gui.player_options.mute.tooltip": "या खेळाडूचे चॅट संदेश लपवा.",
   "gui.player_options.report": "तक्रार करा",
