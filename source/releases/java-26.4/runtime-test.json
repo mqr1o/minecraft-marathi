@@ -1,0 +1,11 @@
+{
+  "mode": "Isolated Java 26.4 demo on macOS / Apple M4 / Java 25; no paid account login used",
+  "standard_pack": "loaded successfully; visual check found separated Devanagari parts and misplaced vowel marks",
+  "readable_companion": "loaded successfully; title menu, pause menu, credits menu and demo-world HUD visually inspected with joined Marathi words",
+  "scope_limit": "Smoke test only. Realms/multiplayer, every game screen, accessibility and Marathi search have not passed functional testing. Dynamic/player-written Marathi is not shaped by the companion.",
+  "evidence": [
+    "screenshots/standard-title.png",
+    "screenshots/readable-title.png",
+    "screenshots/readable-pause.png"
+  ]
+}

@@ -1,0 +1,22 @@
+Minecraft in Marathi (मराठी) — Java 26.4 language pack
+
+Translated by Aansh Bali.
+
+My mom and I wanted to make Minecraft playable in Marathi. Marathi is her mother tongue and one of my main languages, and we have been checking the localization together.
+
+This community pack covers all 8,805 language-file entries in Minecraft Java 26.4. Proper names, music credits, keyboard labels and symbols are kept where appropriate.
+
+Downloads and source: https://github.com/mqr1o/minecraft-marathi
+Release downloads: https://github.com/mqr1o/minecraft-marathi/releases/latest
+
+There are two versions:
+• Standard Unicode pack: ordinary Marathi text.
+• Readable companion: a static-text font workaround for joined Marathi letters and vowel marks in vanilla Java. It has limitations for Marathi item search, copying, narration and dynamic/player-written text.
+
+To install, copy ONE ZIP into Options → Resource Packs → Open Pack Folder, enable it, then select मराठी (भारत) in Language. Keep the pack ZIP closed.
+
+We would love feedback from other Marathi speakers—especially wording that feels unnatural, incorrect terms, or text that does not fit. Please include the game key or a screenshot when reporting a correction.
+
+This is a community resource pack, not an official Minecraft release. Mojang has not approved or added it, and no official inclusion date is promised. It targets Java 26.4; Bedrock and Launcher text are separate projects.
+
+Minecraft IGNs: Mqr1o and Aansh.

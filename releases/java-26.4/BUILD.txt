@@ -1,0 +1,20 @@
+EDITING AND REBUILDING
+
+The editable source is source/releases/java-26.4/mr_in.json in the complete kit.
+Keep all game keys and formatting placeholders. Edit the Marathi values only.
+The resource-pack copies and release mr_in.json are generated outputs.
+
+To rebuild from a local checkout, run:
+python3 source/build_release.py source-data/en_us-26.4.json
+
+The readable companion also needs macOS and the Apple Command Line Tools (clang).
+For a standard pack without the companion, append --no-readable.
+The kit includes the font, font licence, renderer source and reviewed draft-1 reference.
+It does not include Minecraft or Mojang's original English language file.
+Obtain your own Java 26.4 client.jar through the official Minecraft launcher,
+and extract assets/minecraft/lang/en_us.json into source-data/en_us-26.4.json.
+The build checks the exact source checksum before writing packs.
+
+The font atlas is regenerated from the edited Unicode source on every full build.
+Do not edit private-glyph text inside the readable pack. It is generated display data.
+The unmodified original project, draft-1 and draft-2 are retained on this machine.

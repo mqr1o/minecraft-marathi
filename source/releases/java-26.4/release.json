@@ -1,0 +1,21 @@
+{
+  "version": "26.4",
+  "pack_format": 104,
+  "english_sha256": "926c80e09323490ccf0388dbb6a29c3805927b07b21ec368b5bc5613aaaabdce",
+  "client_sha1": "4c2bf9e253762186ec9d85a4583ace96caa2a82e",
+  "metadata_url": "https://piston-meta.mojang.com/v1/packages/f28593f100192e4ff35c66734d29aad86fc7afd8/26.4.json",
+  "release_date": "2026-12-08",
+  "checked_date": "2026-12-09",
+  "previous_entries": 8559,
+  "entries": 8805,
+  "added": 250,
+  "removed": [
+    "item.minecraft.music_disc_bounce.desc",
+    "item.minecraft.music_disc_lava_chicken.desc",
+    "item.minecraft.music_disc_tears.desc",
+    "upgradeWorld.progress.type.region"
+  ],
+  "english_changed": 312,
+  "marathi_updated_for_changed_source": 83,
+  "font_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansdevanagari/NotoSansDevanagari%5Bwdth,wght%5D.ttf"
+}

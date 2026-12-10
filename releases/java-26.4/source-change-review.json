@@ -1,0 +1,1250 @@
+{
+  "advancement.advancementNotFound": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "c88444bfa4cca3ab4fee59a9d3439a3703d177dcc53c6ed9303a5cf04c79deb9"
+  },
+  "advancements.husbandry.uh_oh.title": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "cff0220afbef1cc13f8682a50cb6f5d82ee19be70c03063657e2c4acb4b2d27c"
+  },
+  "advancements.nether.distract_piglin.title": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "cbb54e2cee60b446d8353e8430704f269f0d8ff33cdf4ecf60bf512551bd0282"
+  },
+  "argument.anchor.invalid": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "4c23b4a270f81e2e77834b0f1229d6b53172416f26999f3a001a05ca150a0aaa"
+  },
+  "argument.component.invalid": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "dcceac64edae83e2f0a563ac56cd0b77947488865014bd333843615b2901007e"
+  },
+  "argument.gamemode.invalid": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "2037ecae84ee94c71008f7e3dc59e3dee1e17f9c3acd1af1720d435a24fe2b49"
+  },
+  "argument.id.unknown": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "bf35f6e30fa4aae366cc3151c82c4b53df2fa6f602a364e3883ca1485e5fa04a"
+  },
+  "argument.style.invalid": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "3304d80bdd48bb5d17451eb97d251e38a92cbcc0fcb119d4c3add179043d299e"
+  },
+  "argument.swing_animation.invalid": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "6ca219fe0493ab2fcc9a12139826c458044fae00f4d56a97c3038116daf115e3"
+  },
+  "arguments.function.unknown": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "88c988110e4bd8613aed8a61bb8231ec1e3bd3414aeca2b0e32860aa1619c412"
+  },
+  "chat_restriction.chat_disabled_by_options.action": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "156cdf8994d5b8abb774eff36810e7c236c83c59b7405c82572004b854f09aec"
+  },
+  "chat_screen.title": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "3d23375112c6453396fb018275082a3e7bec0eb85caf29357eec2e0549f41b9a"
+  },
+  "chat.copy.click": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "ca1540bbe081baa9988bca3b8775065c6999aec6c2de26e60dd0018ffa32e4e0"
+  },
+  "chat.queue.tooltip": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "118e4c2bf2a3c2bb963f5464c8d89a89372e82bfba875c4a2d85de735e279999"
+  },
+  "command.compute.result.named.invalid": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "c2541a18aaebdb71efbd523ae33b129c8cc666463ffc15c9b27d450c21ceb30b"
+  },
+  "command.compute.result.unnamed.invalid": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "363b75b6ca92cb1fd4f55bb4622f37b3485e9046c2b39305098a5025f4814f0a"
+  },
+  "command.trailing_data": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "e24cf7da1da3933120564955dc0547d14c4fa1d4338cb2ce8bc28ed872b3a1eb"
+  },
+  "commands.data.modify.invalid_index": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "b5d58490e4fce92781d791436c0489755fcf723c69aa913a99076fe4dc896a9a"
+  },
+  "commands.data.modify.invalid_substring": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "16718ba68ae38084fc84a40c080610bf8cf3a32522cbef50a972bbfacaa90e5c"
+  },
+  "commands.function.error.argument_not_compound": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "909c6272e821055b4d1c74d11b1cd6ddffd3fc79fc3f666e43df03bb61cac420"
+  },
+  "commands.item.source.no_such_slot.unnamed": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "e625f84dfdf7d04a328a956301a34ddd7c0952935ed17bb56b11a7568c9473b2"
+  },
+  "commands.item.target.failed": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "6ea2fc34c24825c2aeab9414c0650e1b503ba290b92cefa6eadc5a6f891edf32"
+  },
+  "commands.item.target.failed.known_item": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "ee30856b65397f961581e58d0ad95ba85b4013ee0765009a19c1eff56a9e90b2"
+  },
+  "commands.item.target.no_such_slot.unnamed": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "c898c1d56d734bca0b0a83f20ec690f112c9d084b188da644440c787ba655906"
+  },
+  "commands.posteffect.list.success": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "901eec2058f2fa1dd9dc8a8038633358d37c8876c5d9a27cd3ecccb8798e2f9e"
+  },
+  "commands.scoreboard.objectives.modify.objectiveFormat.clear": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "e57b61d3565f4d3b95d80e7540f4f7ad47c7e91eb2c74c1fa93e998cfe4fca85"
+  },
+  "commands.scoreboard.objectives.modify.objectiveFormat.set": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "9a1bfb9fe02a6c5d7ba26d7f6ab97b73749e30b8d4999609d63b10a4efcab92d"
+  },
+  "commands.scoreboard.players.display.name.clear.success.multiple": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "47cd8fa296ad3140a405ed1224c80a679c245d7f4194b68664de2c9ec2f90cd3"
+  },
+  "commands.scoreboard.players.display.name.clear.success.single": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "2a8b2f6f7bd86beff540408cae00459ed3ee379edb792df078311d226f532650"
+  },
+  "commands.scoreboard.players.display.name.set.success.multiple": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "10c009714cd02ab1ce3fee56425aadec209f11f026f81a96097af4cb3ab73590"
+  },
+  "commands.scoreboard.players.display.name.set.success.single": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "3f5052635829512cb8d01635606d3fcde3bc53300549289bdcfeeb8d80e8a945"
+  },
+  "commands.scoreboard.players.display.numberFormat.clear.success.multiple": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "5b8a334026086826dcde127f44c119e98816cd639b71246609757d45d69281a3"
+  },
+  "commands.scoreboard.players.display.numberFormat.clear.success.single": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "1538bf7f951764dcc3fdb04048723f1dabe9238a8ea9d5d69dfa2644e5a6b200"
+  },
+  "commands.scoreboard.players.display.numberFormat.set.success.multiple": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "fc618fbc4bed10cecb1eaf79851f83ca30dd075177ae1391b1c15badb2763c70"
+  },
+  "commands.scoreboard.players.display.numberFormat.set.success.single": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "2f4568355393708feec8393f76499aad4af5127a160ef8371b9f247e5ff8b987"
+  },
+  "commands.spreadplayers.failed.invalid.height": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "49829ec8010582cee5d88ffe746434a66472897618acf8cb2ace8ef4e8c11a00"
+  },
+  "disconnect.loginFailedInfo.invalidSession": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "9fa1674ec098898976ebfd00a9a3dbefdd401a0ba8caec946dc201d53445071a"
+  },
+  "gamerule.doMobLoot.description": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "735b5b38f2ac1c4673840d0fb843d02d1ae188599f59bacc33c29b926aed0ebd"
+  },
+  "gamerule.doTileDrops.description": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "c82d013c5152814893dbb05b29eb7c5f5565dcb84e9f54c7e8df0b9d840c5929"
+  },
+  "gui.abuseReport.send.json_error": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "d79e937365a751023e829b0ebb676c09ceb9ebb7b09a79c6d26abb8e1ab6a5ac"
+  },
+  "gui.friends.empty_nickname": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "0c163595c6e20be424f2afcd2db6077d2e51227c98494d4e27a1f674ed1e35c1"
+  },
+  "gui.friends.error.failed.message": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "78c58607811c365619ea2c5f4bf94937b59279bdd3e47f373694c5704a5ef0ff"
+  },
+  "gui.friends.error.generic": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "9bde5b5da7913df98e690db86a6a1402ad6ef751e6f25638b7ca4e68825f7de4"
+  },
+  "gui.friends.error.user_may_lack_active_profile": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "be1ee1c549ff171957317624e96ef3d0b7f432fbe6471b7ba24b1d4a0938c3cc"
+  },
+  "gui.friends.narration.button.accept": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "c74953a814c2237ef612ca243cb2f0bb26b680b87bad19c837dec08d41cd6a54"
+  },
+  "gui.friends.narration.button.cancel_request": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "103ef65cb51d622e1e31de2e56c7c5e36bbf2b4189017f31bd3bcdcd0e1f638a"
+  },
+  "gui.friends.narration.button.decline": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "e555598999d3ba4b3c3680e39fbd4aa3bddae1e8463dd3f98b2681c5cdd60b9d"
+  },
+  "gui.friends.narration.button.unfriend": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "899454ea2b66a59895b0271b8afb6a4a850617f14438e92db21f21cacb798dae"
+  },
+  "gui.friends.toast.friend_removed.message": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "b7fd8543652ae2fb6c3c3bfcc5a27548eafc60896cf639113c18b5019999365a"
+  },
+  "gui.friends.toast.invite_from_friend.message": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "ae5ee7b9a5f264367d01f5a5dd7642dae3150b49b0708eac27fd1f47c79afd2c"
+  },
+  "gui.friends.toast.join_request.message": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "7bbd19fb4430662a393cb993dc1f13d8a55e57346f3b35db804f1d81b7fcbe12"
+  },
+  "gui.recipebook.moreRecipes": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "8bba5eb53624defb3b8dcb631443055d59b119f8ef83a2281e609897206aeb9f"
+  },
+  "gui.socialInteractions.tooltip.report.chat_disabled_or_blocked": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "ed09ded960bf2209ed6514f7bd2cfba96b2ccd02be8c66fbf2df36d831437cbf"
+  },
+  "gui.socialInteractions.tooltip.report.disabled": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "5c7ce8855bf17bf44091db9f5d3f3ede598e382421d679016f923983b1aa9611"
+  },
+  "gui.socialInteractions.tooltip.report.no_messages": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "1f4e24697e85ca93f9b3627f6598078bbbf0449c587c18eb0707a67eea292854"
+  },
+  "gui.socialInteractions.tooltip.report.not_reportable": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "a7645c01f35617adf9402c7feba11365b4eb944dfc93cc106efb2defab0e8f61"
+  },
+  "item_modifier.unknown": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "3fd5261ad0149e0b29f38d02ddf6e496a832bf04b296161103089a7f9de73383"
+  },
+  "jigsaw_block.final_state": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "9b6a0624406679f9e9e3cfebd51fefb78990255f58c28a0a5973e6f37d31facb"
+  },
+  "jigsaw_block.placement_priority.tooltip": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "3f9720ffbec5394aad733b19968b5fbbd02a22fd6daf7286069d8897491ca073"
+  },
+  "jigsaw_block.selection_priority.tooltip": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "c5ebe3b63f0db8810297b4bbc21a302bc098263fa9789a5afac63d36d86917e1"
+  },
+  "key.debug.fpsCharts": {
+    "decision": "updated Marathi",
+    "english_sha256": "c3430edb5c9173e981f519bf98ae802460f5ed69aba14821e3684abdc9f2b7fd"
+  },
+  "key.friends": {
+    "decision": "updated Marathi",
+    "english_sha256": "bd104d1b98d032274986497eeb7997c44a1d674b29140e43cd525d33468ecb6e"
+  },
+  "mco.backup.restoring": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "656a172045d25e9733f9f359d7a1b69a1665dae4f42f5e03e64dd8636dcb341f"
+  },
+  "mco.configure.world.closing": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "0143bce92c0bcc8282e3557258f60871f2c61f018068638515b97b82e7dab3d6"
+  },
+  "mco.configure.world.invite_codes.subtitle": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "9415c2d7f55fc166d3310c467f92e8bf826cade7cef07a97662d212a75b0c845"
+  },
+  "mco.create.world.reset.title": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "4305be56115ffc0c9dd8df442369c9ffd2e678720288465b9d1cad15791cb6ab"
+  },
+  "mco.download.preparing": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "273c32176571b5244d1f54626587303bef466ad7080c7501564dd38061319563"
+  },
+  "mco.reset.world.resetting.screen.title": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "2c79a8e92305f20c96b4a1026bfbc73ba58858673b4ba55a542ef13821c92302"
+  },
+  "mco.selectServer.joinCode": {
+    "decision": "updated Marathi",
+    "english_sha256": "a4dd72c4ac5bbc667fc32249e1512bfa05c87b06a97d3e8798af74dd5c3d586a"
+  },
+  "mco.selectServer.joinCode.hint": {
+    "decision": "updated Marathi",
+    "english_sha256": "712831b3a6f67c716de7504e4cb39132294b3881ec4df75d93b4b73a49be36fe"
+  },
+  "mco.selectServer.joinCode.title": {
+    "decision": "updated Marathi",
+    "english_sha256": "479f64e28fa52e38ccd22437ad93dfc71ac21555d16c91926c18ce91480e4eac"
+  },
+  "mco.snapshotRealmsPopup.message": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "6f032979dba1ca8d5d2b7ed222f608a356c4f43bee0156cc5c2824f705728e77"
+  },
+  "mco.snapshotRealmsPopup.title": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "bf1cf0b95c94c114aeeb58b54ff3e4bc76c99e9400b966f043395e47ee46db7a"
+  },
+  "menu.playerReporting.no_players": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "e479115388417627ee6042c2dbd4f30e192d858e3781fb1ea48f0f04b6a60056"
+  },
+  "multiplayer.socialInteractions.not_available": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "1cf00950bec5ee5f1f60a8c0226e0f3856d9449103b08a8397630880e343fe77"
+  },
+  "multiplayer.status.unrequested": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "d5266ca7919e851de13a029cb3540ad37ce29be880e417eba7455fdd8604caf1"
+  },
+  "narration.button.usage.hovered": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "599b3941c44aa0983fc3b389ab9ed81db6167c5d948beae103df4d006e20ba91"
+  },
+  "narration.checkbox.usage.hovered": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "df2347b8d6a7b13c9d0753e3818bc91ccd637fd6cb8ecb9381cb0616f1923791"
+  },
+  "narration.checkbox.usage.hovered.check": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "27b0a4fa8e5314f4cce8e0d1b3fcea2539f6014d80e88124ec5f28936ddccbc5"
+  },
+  "narration.checkbox.usage.hovered.uncheck": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "8f10957a5c76ef399a53200acaff99d645b4b5e55763d9c5aed5b0c42c243ae2"
+  },
+  "narration.cycle_button.usage.hovered": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "446850957ddd18959b3734026c5ac2e9a893b0fd319ddc4c6befe27b8590b317"
+  },
+  "narration.link.usage.hovered": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "7ee73dbc6df455c79c76f52db8cff686b0ca2d2f5657ccbd2fa0a13f1a2becce"
+  },
+  "narration.recipe.usage": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "0090b555a7118e829eb667d4c22a0345d9846465cd4be6a7acbe61fb688f910f"
+  },
+  "narration.recipe.usage.more": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "fbed63a5c598c5520a6e170e7fec2256406dbdbc846f497255f757a758a90394"
+  },
+  "narration.tab_navigation.usage": {
+    "decision": "updated Marathi",
+    "english_sha256": "c62f4e4de1b9a1267f27a0c0d682118610944243f237174abbc018caff321976"
+  },
+  "options.accessibility.narrator_hotkey.mac.tooltip": {
+    "decision": "updated Marathi",
+    "english_sha256": "b6c80f2173e7063bee779f30a978fe5240cb3dcc27dae9faa8279aed7be71c9c"
+  },
+  "options.accessibility.narrator_hotkey.tooltip": {
+    "decision": "updated Marathi",
+    "english_sha256": "461e7c9d6a15825b843e2bff8de4c1244eda925f08ea323f41ca671ef24ab262"
+  },
+  "options.allowFriendRequests.tooltip": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "d8ca56b96d1979072732a0575dfab7d0b68677ae9a6801a7b11ca21c37baf7ee"
+  },
+  "options.ctrlClickEmulatesRightClick": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "5df78ef13ba361dec27574815f9db7e8c4d979c6a7dc25d54053ec1285d9ff6e"
+  },
+  "options.debugGuiScale.tooltip": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "49f0126cca7c5afee7a7ffa126817dffe6201aa73713f6dc926933dea031a1c2"
+  },
+  "options.directionalAudio.off.tooltip": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "6ce279884280cebd2033278ec56ece4628b6d54ba4397312ecfc3ed17f55b949"
+  },
+  "options.framerate": {
+    "decision": "updated Marathi",
+    "english_sha256": "aa41c6bd4df12b571a55e28a5a618a2d7cfdc3d0cd69eaf76ffd8f624ad25e12"
+  },
+  "options.fullscreen.entry": {
+    "decision": "updated Marathi",
+    "english_sha256": "fd218b7737f2404ae0108a08f91e253a0d3270460695ea8ba463584e6424b29d"
+  },
+  "options.fullscreen.unavailable": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "de1920f86e40442a20c4767a60e60a2fc7055651dd6fe47d5b2fcdaa0ed518c6"
+  },
+  "options.hideMatchedNames.tooltip": {
+    "decision": "updated Marathi",
+    "english_sha256": "f2b40a997b29d656ec9592af6e6b7d8660c19660491d71aff2ab0c6e545ce13f"
+  },
+  "options.inactivityFpsLimit": {
+    "decision": "updated Marathi",
+    "english_sha256": "c1415cccbb944e7e8e9e988e2156afa5d3dfc267fdd2279a682b7b8308b26cb1"
+  },
+  "options.inGameNotification.tooltip": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "099fbfe0a56d6c8a5fd9a19ac4bc617e63380e19651c6aad28da3361876c6518"
+  },
+  "options.macFullscreenMenuVisibility.tooltip": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "e9247bef491b99605afa7973d904e5001d85ba6c382a22931c123e8a771f94e0"
+  },
+  "options.quitShortcuts.tooltip": {
+    "decision": "updated Marathi",
+    "english_sha256": "9de24a46b0c04f4d09d7f8a9b00b4f16cd56db95e42aef634c1ed8642628fddb"
+  },
+  "options.vignette.tooltip": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "63ebe775a70d6a2fe74b3fdd2d63f8ac919c8ae5bb4c36251050c1dbe27f6127"
+  },
+  "options.worldOptions.guest.command_access.disabled.scope.tooltip": {
+    "decision": "updated Marathi",
+    "english_sha256": "ad0772cfd32c0ab3926a1f6bc0746ab5dbd4e30071c3ec6e77a0484b7504f805"
+  },
+  "options.worldOptions.guest.command_access.tooltip": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "85873b14f9d72f0b3d0a1db12c659bb835eec9d6db633975200f88a2aaf3e429"
+  },
+  "options.worldOptions.guest.force_game_mode.off.scope.tooltip": {
+    "decision": "updated Marathi",
+    "english_sha256": "3090e44303316d31a882499f413e70c7731109cb9679dc7c3934f01e73cd5b4e"
+  },
+  "particle.notFound": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "aca282e726d8cd86be5ccc07780b32ffb3e3fdbe9b395014aac93c1b0b8cec36"
+  },
+  "predicate.unknown": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "41d02ccf415d5bbfe1a8f102017996b66d0dccb9d5b08759c7d5e662a737d260"
+  },
+  "recipe.notFound": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "18ea4c61accfdf208dae9eed602aa36c5d5faef0ee1fd1a51c1bde856c680aab"
+  },
+  "selectWorld.backupQuestion.experimental": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "c53441bca86152e457f4887c35278e81c9ac43d0cb612804457440d7fdb47e56"
+  },
+  "snbt.parser.invalid_codepoint": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "e64a9d183067285b9027febbcd3e2c63d5700445e4ec9cf1f3cd19705da52e67"
+  },
+  "snbt.parser.no_such_operation": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "181ed00edbe8c1e23da7c0a0cc177a5fb0891e05db761053347a22d09a291816"
+  },
+  "snbt.parser.number_parse_failure": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "1e4603ee88dc96bdf7005bb37f94612c6e2beee2b15b9690db5c37bec54970d6"
+  },
+  "subtitles.block.anvil.destroy": {
+    "decision": "updated Marathi",
+    "english_sha256": "923e7d1f0953fba9fb1949b9c3b2a5c620a847d0a485410b04a25d8ef5e8ec3e"
+  },
+  "subtitles.block.anvil.land": {
+    "decision": "updated Marathi",
+    "english_sha256": "8da1ca928655dc4ec0994188b95388ec017b87a7136972735a8ce636f5aee58c"
+  },
+  "subtitles.block.anvil.use": {
+    "decision": "updated Marathi",
+    "english_sha256": "8ca98f6fd7d9bcfc45b605a3747961999b281d3b69d3cf1c743c2f312a1f8d18"
+  },
+  "subtitles.block.beacon.power_select": {
+    "decision": "updated Marathi",
+    "english_sha256": "dbd51a28d820bf0a1e843198caeead1ecec033e0de1ff46a732ac19a6b7cf22c"
+  },
+  "subtitles.block.chest.locked": {
+    "decision": "updated Marathi",
+    "english_sha256": "1c8aec18a9067972297eefa7333c4129263cca198ad75a59b727e6173739c79f"
+  },
+  "subtitles.block.composter.empty": {
+    "decision": "updated Marathi",
+    "english_sha256": "78859d6f3bff475c773a7464adb6848fd25e975ab6dadbe0b1952a89eee8ba5f"
+  },
+  "subtitles.block.composter.fill": {
+    "decision": "updated Marathi",
+    "english_sha256": "445391cf0be0d4d3c4a52d371a45e75a673cd35d7dac292b63d93b14be556581"
+  },
+  "subtitles.block.dispenser.dispense": {
+    "decision": "updated Marathi",
+    "english_sha256": "da944d19aaa8ea7aadd0e3ddd98b56bb9ccc346fa62d0ef9fa1a8a1f5d2a1ad5"
+  },
+  "subtitles.block.dispenser.fail": {
+    "decision": "updated Marathi",
+    "english_sha256": "33c5cc59523ac0c5dea594a01c1276d1c447cfb923bd347783c3fa2e6b8998cf"
+  },
+  "subtitles.block.enchantment_table.use": {
+    "decision": "updated Marathi",
+    "english_sha256": "ac15a26de94970aa82b990f61c400c9c0e72955bafcf60e444fd19e389523a35"
+  },
+  "subtitles.block.fire.extinguish": {
+    "decision": "updated Marathi",
+    "english_sha256": "ae38f5c2d0d358dc19d13f1e68db389f24b69d426910a2a67f41bbbfd7ab4e25"
+  },
+  "subtitles.block.generic.place": {
+    "decision": "updated Marathi",
+    "english_sha256": "e9e866a349661a12f22ed101ba6a971e78949444d872d36a291da1faf5d36e50"
+  },
+  "subtitles.block.grindstone.use": {
+    "decision": "updated Marathi",
+    "english_sha256": "4c10f4cde66ebb60b7c10071cb7460ea81a41d682205e556edde99d7a1f6ab48"
+  },
+  "subtitles.block.growing_plant.crop": {
+    "decision": "updated Marathi",
+    "english_sha256": "4c24896aa96aa7fc901e62add40ba975af3081e1a54a3d2b64348d598f932d3e"
+  },
+  "subtitles.block.honey_block.slide": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "83dc9b3a7dbb62830c1238a5ddb7ea807d4623a8af424f77206dfa369216af47"
+  },
+  "subtitles.block.pointed_dripstone.land": {
+    "decision": "updated Marathi",
+    "english_sha256": "d1f102a7ead472b2e27d5585c7786d402ba79940b51503b28e082b45fc556bc1"
+  },
+  "subtitles.block.poplar_leaves.ambient": {
+    "decision": "updated Marathi",
+    "english_sha256": "b3a8cb2ec089dca6390d83f0a5710ece08e34034700c15dd663d4906899e0949"
+  },
+  "subtitles.block.shelf.place_item": {
+    "decision": "updated Marathi",
+    "english_sha256": "6753d8dab8eea2da33f7ef7c3a20a1e4e10a6e752f475e41ff7b677a36418f68"
+  },
+  "subtitles.block.shelf.take_item": {
+    "decision": "updated Marathi",
+    "english_sha256": "d102690ab4c1b3b954efa93ba324974aff29fae982625d39fe6495d98c2b3b6d"
+  },
+  "subtitles.block.smithing_table.use": {
+    "decision": "updated Marathi",
+    "english_sha256": "af06f745cb76aa49fe641efb9d905d455163296fb95cd07866a4b289bde4a22a"
+  },
+  "subtitles.chiseled_bookshelf.insert": {
+    "decision": "updated Marathi",
+    "english_sha256": "b1aa16331fff9262022b4bea79a07ad9648df4292ed979498e0258e40aa867dd"
+  },
+  "subtitles.chiseled_bookshelf.insert_enchanted": {
+    "decision": "updated Marathi",
+    "english_sha256": "00f8eccb0c05381ddf239ded942f457470e8e6f962ed80d3d29f6c2d0b6ff80c"
+  },
+  "subtitles.chiseled_bookshelf.take": {
+    "decision": "updated Marathi",
+    "english_sha256": "080fda2a1ab94693a89b68e763b7f0d4277089200b3eb5d33792ba1005fed0fd"
+  },
+  "subtitles.chiseled_bookshelf.take_enchanted": {
+    "decision": "updated Marathi",
+    "english_sha256": "3356ca8d93d0322e6bafcb17b6594f38bbd785abb380826a1eac3c51b39eb991"
+  },
+  "subtitles.entity.allay.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "bf0a812675403df88f21a034e663f6be4a0e10d53c07819abb1d4c9c1ffa0b26"
+  },
+  "subtitles.entity.armadillo.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "2fdbc4667464d7dcfc7e53914f2c9de88b752212304f9d5e77b6b29d874ed59d"
+  },
+  "subtitles.entity.armor_stand.fall": {
+    "decision": "updated Marathi",
+    "english_sha256": "ed4c12823465730bb4a8f1d760c3f6a90f26d7eb254738c44b71d00d392862e8"
+  },
+  "subtitles.entity.arrow.hit_player": {
+    "decision": "updated Marathi",
+    "english_sha256": "259ccea437681c4712ce6b33b6a2c3ce9784d66ee2c57787ce001c0d9c61259c"
+  },
+  "subtitles.entity.arrow.shoot": {
+    "decision": "updated Marathi",
+    "english_sha256": "0a637a59fc2fe9ea5b19bf8057fd2f2a6b7c4b0e8265c673bf841c296f6b859b"
+  },
+  "subtitles.entity.axolotl.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "adf1c01140697a1ce05f5a237bdb07e0c368765eaade1c20f78b61519d08fe39"
+  },
+  "subtitles.entity.baby_cat.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "ddc163d330d78ec678ea42c2f16343fc2ce5a780b9e08736c302e76d7067ce37"
+  },
+  "subtitles.entity.baby_chicken.hurts": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "41ac5ec7fc5a456848b96f71acc23f3b1ded1b70d027fec17854bff9ab1191a1"
+  },
+  "subtitles.entity.baby_horse.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "83b01dce96fa6ebe1444f86fa7640908fe02eb6ea9407beb98fddc1f6d9dd7b4"
+  },
+  "subtitles.entity.baby_nautilus.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "abad0a522efabdfdc07314c77494cf61f0209c85a9964754714b7cb76588ed48"
+  },
+  "subtitles.entity.baby_nautilus.hurt_land": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "abad0a522efabdfdc07314c77494cf61f0209c85a9964754714b7cb76588ed48"
+  },
+  "subtitles.entity.baby_pig.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "89ab8733fb3222d82a47c2c9e5b0954ef60176a1a085ffae91330bb2c634d989"
+  },
+  "subtitles.entity.baby_wolf.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "e0dc7cc7530b67d92324993ece16842281bbb9504483247468a81881ab78b5b9"
+  },
+  "subtitles.entity.bat.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "d55030cc055f0e524446927d8f9365f177b56295f27df1f6a75fd29162e9c8a0"
+  },
+  "subtitles.entity.bee.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "126da6cbc6b42efe6ef53ce103a9f0a2448470f510aca4c80e5b5436a98a1ac7"
+  },
+  "subtitles.entity.blaze.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "b8bf3ef2c93efce5c6a327cd0f0ed13d6f0b4b88b8807940c2a87d1d56404834"
+  },
+  "subtitles.entity.bogged.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "2a597b439e754cce12bb6770535890b0c781ebf5962dfc300221ff05c30c992f"
+  },
+  "subtitles.entity.breeze.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "a6ec5e26552d71ee3acf17e5d0fb4295018d85097cee22cc3dfbcac3313c6219"
+  },
+  "subtitles.entity.camel_husk.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "611bb8da6790ee6334cfd9eafe2d776e1375c7bbadca927b5fb9a94eacb53cad"
+  },
+  "subtitles.entity.camel_husk.saddle": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "b5ed506c8f014b0cdf84d015d637cb03f0223bd4dd169c1d7bdb3f4e855353f6"
+  },
+  "subtitles.entity.camel.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "f44bbe14ce0814fa13aa5aa682da2817cf0bc5076d18a5b4a3bf6294be4d6346"
+  },
+  "subtitles.entity.camel.saddle": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "b5ed506c8f014b0cdf84d015d637cb03f0223bd4dd169c1d7bdb3f4e855353f6"
+  },
+  "subtitles.entity.cat.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "604908a6521914d27fa196176803d35f40b5a80d6dcacce8c5956ea310f91252"
+  },
+  "subtitles.entity.chicken.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "5e877c8d03d97e16fdffef63e69154886c116f04a113b01603e8ac8a31487525"
+  },
+  "subtitles.entity.cod.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "39985d04fbbc9ab10dac86c41af5bf9600b5ae85d58170bfa9ce7dc73dfa773d"
+  },
+  "subtitles.entity.copper_golem_oxidized.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "4e1306d04da1cf71e90ad1083c474d68419c48112f5e9b5a356ed9d5a5048319"
+  },
+  "subtitles.entity.copper_golem_weathered.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "4e1306d04da1cf71e90ad1083c474d68419c48112f5e9b5a356ed9d5a5048319"
+  },
+  "subtitles.entity.copper_golem.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "4e1306d04da1cf71e90ad1083c474d68419c48112f5e9b5a356ed9d5a5048319"
+  },
+  "subtitles.entity.cow.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "1aa37e5887c559e0841cd11190e9e8c4ca1fe3d81a7faadf217d017d7a33fb05"
+  },
+  "subtitles.entity.creeper.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "c0087f51d7101ed71954d5d211422328c1f5ff1b7a68f85a648fc68281e67dc3"
+  },
+  "subtitles.entity.dolphin.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "5ace5557888eec38c8cbd0879c74df101eac3a73296589bdc78146730311dc76"
+  },
+  "subtitles.entity.donkey.chest": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "a5e1e8f6a4c48e85d76a243de23562dff3b5e11196f14f4f176848565f5bf916"
+  },
+  "subtitles.entity.donkey.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "c74eaec931cdf663956b499dc147e679494ddb4338aee4dcbe2ac35f2553f95a"
+  },
+  "subtitles.entity.drowned.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "07367cb2006e87cb1d88565c8c6f4cae0f852774dd908a053dd8911492dc368d"
+  },
+  "subtitles.entity.elder_guardian.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "7ce5ee4bd311ff37285e7c5042de354022180f89f61fe45f8210412a07a22d25"
+  },
+  "subtitles.entity.ender_dragon.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "a3fbd3166073294c0e97aaf4d779ea2b3dc1fdb2954d24b577eeff4254e45605"
+  },
+  "subtitles.entity.enderman.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "5649de3dfbf1f9f70f91b98d2d41daf72ff3cb629ee14b1ef4a4b2a71c11fc69"
+  },
+  "subtitles.entity.endermite.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "aee4d5e10baecf9b73c77998ac7e9a2f4fc3ef3caa0a36e979c34ae44e13553b"
+  },
+  "subtitles.entity.evoker.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "bf986430e82881519691ff3d88a8d70186654a193cc053b8bef349119f002c39"
+  },
+  "subtitles.entity.evoker.prepare_summon": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "1f77979312d7aa5f527f0e5088cdd524e0b82b7023eb2080f6f675fc03a7409a"
+  },
+  "subtitles.entity.evoker.prepare_wololo": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "e151391b5ebb1b70c31f317087f021a3d6286f21080ca7afb99657bf5104335c"
+  },
+  "subtitles.entity.fishing_bobber.retrieve": {
+    "decision": "updated Marathi",
+    "english_sha256": "b3c02ecf71d7552833ae33d3a7aec064af73790d14867925d6048e6cc29a2b67"
+  },
+  "subtitles.entity.fishing_bobber.throw": {
+    "decision": "updated Marathi",
+    "english_sha256": "8a18368f88ca26faded638561b53c4d356fd4e808835f15e3527b7b4a17c059a"
+  },
+  "subtitles.entity.fox.aggro": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "82c520fe1b077093d21d8eaa9ccdf346d504c2bfddba7e0d081e289b692d5537"
+  },
+  "subtitles.entity.fox.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "7093f4130658c43ea67bdb0fa2ab156718bf537926059e91bb23bde85a6975ae"
+  },
+  "subtitles.entity.frog.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "2157fa4b4d16da8ba857977cd80278cb28e265ffc6c7642312a67a22cfaf865a"
+  },
+  "subtitles.entity.generic.big_fall": {
+    "decision": "updated Marathi",
+    "english_sha256": "ed4c12823465730bb4a8f1d760c3f6a90f26d7eb254738c44b71d00d392862e8"
+  },
+  "subtitles.entity.generic.burn": {
+    "decision": "updated Marathi",
+    "english_sha256": "991c38ffcb3daf61143f566de9dfa27235e6a6f0b9c6f42cedf81c3a2f49b4d2"
+  },
+  "subtitles.entity.generic.death": {
+    "decision": "updated Marathi",
+    "english_sha256": "0a88ebd7ba5efe44d23a3f5326805ed9e9f7c00bf2c8fbb8f4e9f159503f355b"
+  },
+  "subtitles.entity.generic.drink": {
+    "decision": "updated Marathi",
+    "english_sha256": "c83c2cbd8d191a585bc700a66e4a24337bcfc7b689e85e3739a15339b15a5e6b"
+  },
+  "subtitles.entity.generic.eat": {
+    "decision": "updated Marathi",
+    "english_sha256": "de271fa0edf2dcc240f69a4cbde4af8f4ee209827101bff1d7cc8dd0431cda28"
+  },
+  "subtitles.entity.generic.explode": {
+    "decision": "updated Marathi",
+    "english_sha256": "7bbf3183acf30baba717038216fb43456518519cc0c965a6d3eac1a847b30292"
+  },
+  "subtitles.entity.generic.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "23e783d09cca03421770be6547ed7eabde611896827275011d7d35d9e139ed0d"
+  },
+  "subtitles.entity.generic.splash": {
+    "decision": "updated Marathi",
+    "english_sha256": "f5e6213add8d7f594cbaff67714534d224e48a79d54cef240125f4ce027411be"
+  },
+  "subtitles.entity.generic.swim": {
+    "decision": "updated Marathi",
+    "english_sha256": "112bf8e421eea7ed36ab1935c77c51f3fdc234e50ab2ad91de8705eda1c03c6b"
+  },
+  "subtitles.entity.ghast.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "7ed6b2d9274eef49bffa5efd6c8d2515c6da26e0639715f18ffc46584eeae5bc"
+  },
+  "subtitles.entity.ghastling.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "40b11257b344daba03cdae6540459e880f7d4a8f49225fef4e23eae581ec467e"
+  },
+  "subtitles.entity.glow_item_frame.add_item": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "4b0af1bb4baa85c0185a7709a0ca3fe421628d2a7c3853f15803a89c83945527"
+  },
+  "subtitles.entity.glow_item_frame.break": {
+    "decision": "updated Marathi",
+    "english_sha256": "e04bf73340e5fd2b6e6d8a48431f1a9000c4bd63100dc885e19fbce9ef7e1fa4"
+  },
+  "subtitles.entity.glow_item_frame.place": {
+    "decision": "updated Marathi",
+    "english_sha256": "4fe7ee3dee8c578ee1199d42beb6dc51244452e8ccd6d52ceaa080c8b6442b12"
+  },
+  "subtitles.entity.glow_squid.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "cf15b64d81a173e1557b7fbc79c3ee63bd7687fa9d4cf5b656ca6eb9611262f0"
+  },
+  "subtitles.entity.goat.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "d6ad65264ea8dce68e0d26d47a8c4c66560617ec4b741e9abf130ede1cfb6ae7"
+  },
+  "subtitles.entity.guardian.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "dc787b1d37c83aa4d4e832ebe34186dfc532e86e941eb839c7a572c8c05fe49d"
+  },
+  "subtitles.entity.happy_ghast.equip": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "174a80397e5e1fe89cd4f7139682d84c791162ee709456869ed0f2e26405c3cf"
+  },
+  "subtitles.entity.happy_ghast.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "136a890883f3ceb2a96880b28fd54347d9f4944e6a56c23bf43eb7b78c0a9ef5"
+  },
+  "subtitles.entity.happy_ghast.unequip": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "25af0edc1cf0da939da1e768c33d18a5572ebfd6c8024f84f396464452e30b4f"
+  },
+  "subtitles.entity.hoglin.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "e2b77deb5f06a4dbadace761feab90a0513e0ddf41b467c7cebfc0ffbd2ad6f8"
+  },
+  "subtitles.entity.horse.armor": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "6f25f1373fcc722d964ba0aa9774467d968ea3042baf6865905a3860243cb474"
+  },
+  "subtitles.entity.horse.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "d6f19de03787529d1cf51aa6394078ebb72b02595d7b7a56e0c740a09b525987"
+  },
+  "subtitles.entity.horse.saddle": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "b5ed506c8f014b0cdf84d015d637cb03f0223bd4dd169c1d7bdb3f4e855353f6"
+  },
+  "subtitles.entity.husk.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "f41b5c34871e4aaa0b3f1fe021c0be2ee47f4c59e84a6c9786465783f65cd678"
+  },
+  "subtitles.entity.illusioner.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "f57cb19e4ef0e07d3fc45ae23121af3f7f8008713d1e58129af1e52969ecab20"
+  },
+  "subtitles.entity.iron_golem.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "a08dbd6d4e51c4f7a554bef2053f068bba07e69a5296122166821ad57d82f02a"
+  },
+  "subtitles.entity.iron_golem.repair": {
+    "decision": "updated Marathi",
+    "english_sha256": "608b4c99c5bd267afdfe34f724f1bcca3afd08eff5097826a2b41804cc4de475"
+  },
+  "subtitles.entity.item_frame.add_item": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "ae88e997a163acd695da83618cd466a7342c63a55e01d15c22b667aba078cfd1"
+  },
+  "subtitles.entity.item_frame.break": {
+    "decision": "updated Marathi",
+    "english_sha256": "bdf557c43f31577317b8beb5f820da6e371b93b2c5ff7ee085ab7b11f13a64b3"
+  },
+  "subtitles.entity.item_frame.place": {
+    "decision": "updated Marathi",
+    "english_sha256": "8bcdd63cab53a03080727957e4e0f81eaa23b886273c114c90671a5c26ec077c"
+  },
+  "subtitles.entity.leash_knot.break": {
+    "decision": "updated Marathi",
+    "english_sha256": "0c62ac561bd08b60990d39528b655850e127d65df75ee0bef5caff09f83a7467"
+  },
+  "subtitles.entity.leash_knot.place": {
+    "decision": "updated Marathi",
+    "english_sha256": "a0683974ad5d3be8d081baf4c081710f1b68d7e54f6cbe78d7b92dc4cf56bdd0"
+  },
+  "subtitles.entity.llama.chest": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "835d2745eafd864eee47ffc59eeca3db0418d534d8ee778350b8b4bd40fd1292"
+  },
+  "subtitles.entity.llama.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "bdb63f69370cf74815d8e8935a185d5648205167f01948a8f3a91263a4e45e77"
+  },
+  "subtitles.entity.magma_cube.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "327ff0ed3e5c35187e56a0e0710f7bb5dd52534e0004cb643ee125db8b21818e"
+  },
+  "subtitles.entity.mule.chest": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "9fa8173a9cea3ae9eb20e822949decd1ab23c716c7a15e32f667e985ca3e9884"
+  },
+  "subtitles.entity.mule.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "758accce63574e49748d32afec1ebfb87fb723cf218a2816ee2cd669f67b9314"
+  },
+  "subtitles.entity.nautilus.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "94b8a91467fdd932733897ac79577529318b744961912d1aac2c0160370d85aa"
+  },
+  "subtitles.entity.nautilus.hurt_land": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "94b8a91467fdd932733897ac79577529318b744961912d1aac2c0160370d85aa"
+  },
+  "subtitles.entity.painting.break": {
+    "decision": "updated Marathi",
+    "english_sha256": "b5fe454f612ebc47f01966902c98be1665faa4d5f54878f9518ec1115df8c674"
+  },
+  "subtitles.entity.painting.place": {
+    "decision": "updated Marathi",
+    "english_sha256": "8139fbe9ea6e2530b21d3f6570efae6ec67e3ffaf0e83d39e1659b4fd9236785"
+  },
+  "subtitles.entity.panda.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "3116fc88832a42521119638017137e180cdc961da6ac54c21a71a954b56de191"
+  },
+  "subtitles.entity.parched.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "5b3287c56cc07ffe27132f21b695d2ff85442d8ac1c824c09ba8057d60bd3123"
+  },
+  "subtitles.entity.parrot.hurts": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "337b6391aa2adede718fc325c1e88a69ae0ff463326af0d6861c24b70fc22dff"
+  },
+  "subtitles.entity.parrot.imitate.wither": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "990969753701df4769b1c2248cfa00465bfc350fb24c9ef04d1ba7cefb79996a"
+  },
+  "subtitles.entity.phantom.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "1cddb6ac91db038e1f3f0c6aa2a0a27a712601eec95951e5bfaa9ad18ccef8d2"
+  },
+  "subtitles.entity.pig.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "68596cebc6b146d63163e4b10b63e725fb214a99be128cf675cbd6a2917e1aa3"
+  },
+  "subtitles.entity.pig.saddle": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "b5ed506c8f014b0cdf84d015d637cb03f0223bd4dd169c1d7bdb3f4e855353f6"
+  },
+  "subtitles.entity.piglin_brute.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "1851b7df3350297312f131376eefdf13edb9735a6afeb2335645f5e3ef307378"
+  },
+  "subtitles.entity.piglin.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "0ba664de88c51540ddb673bbe8f736b717778cb5a5840414fb3e9cb811dd1d93"
+  },
+  "subtitles.entity.pillager.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "894d573b8edcee7b342f6fa18688ad44472eb38186c0d76d5c42639b31e43e5b"
+  },
+  "subtitles.entity.player.burp": {
+    "decision": "updated Marathi",
+    "english_sha256": "4ff9cdfbbe34b94702a145240b191f92106276ef11f24176a214bed491ccb164"
+  },
+  "subtitles.entity.player.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "0972448c10c0ecbf6696c9cf3cc9dfe6bd2d3bda163d7056e6becda1c9813ef3"
+  },
+  "subtitles.entity.player.hurt_drown": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "2b48fdf4bf95c471f80e81de1fa88ebb0d644ac08e2cedf67afaf581f28afb88"
+  },
+  "subtitles.entity.player.hurt_on_fire": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "00f9da78849926891d426c713d87c4441cee5ea5a7fca3047e5c75f999eeb47b"
+  },
+  "subtitles.entity.polar_bear.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "a50544d6139a21a1e6182aad77fb1e114d08c92dc12011ccd6f4e9f45a1fd945"
+  },
+  "subtitles.entity.potion.throw": {
+    "decision": "updated Marathi",
+    "english_sha256": "f40bf44eb0d3ec7f89d4752201c7f779dd61fca200f677c223def8d2434cc69e"
+  },
+  "subtitles.entity.puffer_fish.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "46ff3248d50b6a30682381501dd32bbd5ee02f798569384659afb9c2cb6d444f"
+  },
+  "subtitles.entity.rabbit.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "d4164fe0d578c897cb35022131417ae4f0ce3822ae47e1f7abf75432e9fdc372"
+  },
+  "subtitles.entity.ravager.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "b14d04953f05eeb60be19e129b265712b2733b1631425d4744c9c2085d85e96c"
+  },
+  "subtitles.entity.salmon.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "17695bc7069012532d0a725769f5c35542995e8b55905ad6353cee9ecc57d1c9"
+  },
+  "subtitles.entity.sheep.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "91139042da9d2f15666584f8f5a4ad62ad66e21312dffc380f444b56efb9e557"
+  },
+  "subtitles.entity.shulker.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "a144bffe6b07728606aee7f703757b9b36f2d5d3d5dfad2372dccbdd3a63b661"
+  },
+  "subtitles.entity.silverfish.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "748666c10bfd189d49f448c4d2a99b6843ab9987c72c3d3f05f82a1e37f87681"
+  },
+  "subtitles.entity.skeleton_horse.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "e89358f455a95d4c9995974dfadd5f36d3676e9f1c3cfdc12d04ab91d847b24f"
+  },
+  "subtitles.entity.skeleton.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "23f647410ff07f28fbb5c4ca16149ebf81b8f09e0dc01a58aaf0f33ffc24e545"
+  },
+  "subtitles.entity.slime.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "011c0d098868a0dd9f5ed5bcb6dc6f36f7312c317c6fe1663047a8028012ba53"
+  },
+  "subtitles.entity.small_sulfur_cube.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "02dc55720dc430ff880c8cce2ef551b0dee8f4b289a3ab39418031916f0a6ce0"
+  },
+  "subtitles.entity.sniffer.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "473427d73fc50363f556dca7f5ce76e3af4370cecd138c3b080692074b524e0f"
+  },
+  "subtitles.entity.snow_golem.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "f817f95a13e931d0fa931fae9b9f74858754912fb3b0fb0bd17e2c748f217b7f"
+  },
+  "subtitles.entity.spider.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "5ddea1ebe8e428446acd99d6d663a063559ccc2cc6e908a044f1284915dd602e"
+  },
+  "subtitles.entity.squid.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "66e8b06c6ea0c6161ddd39562fc568a2ce92466bd684bfe43802e66d6fcf36db"
+  },
+  "subtitles.entity.stray.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "cc540c5c21ab1e9b58a937dfbdeb7248bd534355a6f818d0a5dd4fe43973b4f1"
+  },
+  "subtitles.entity.strider.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "b2c8001516c4d9db5b59b6014f3a2c67c879f6e1ba9a2d5461a923babef0c7e6"
+  },
+  "subtitles.entity.sulfur_cube.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "3f04492e3d3ec385d71e48a7ff123f8baef396019cab7655ce5535166f39e632"
+  },
+  "subtitles.entity.tadpole.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "ec31dea039a9897aa9e3ce3f9c361255f33148617082b74c133d5820777061be"
+  },
+  "subtitles.entity.tropical_fish.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "1e48e3bbe1f65f53e147c0d36003d418ab12edd9d9492a87ad06fb755e915b40"
+  },
+  "subtitles.entity.turtle.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "1c42258427f1eee786fa29f2655273d83c78625724e0677c4e6775956bc7e449"
+  },
+  "subtitles.entity.turtle.hurt_baby": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "582c4d1932bfb769490f4a1876690eeb968944b31ad7c011035e9c2b4eb93989"
+  },
+  "subtitles.entity.vex.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "801e62700c9f324b3dc8589173632c057d1dcf00c71c0cbd15fef6876ef615e1"
+  },
+  "subtitles.entity.villager.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "10eb91732f92c8ada88b26247bf200a6d762ed4c97551b248611c57562a52fc5"
+  },
+  "subtitles.entity.vindicator.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "937b8fd8297ddc7d600bb1bab805c9c421039b0166bb2c73d1e292980554b7cc"
+  },
+  "subtitles.entity.wandering_trader.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "090eb35c0f51a6e3f58633650faffcd7e5b6b7bae69ff73fc15a6a43c86ab9f8"
+  },
+  "subtitles.entity.warden.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "df2de88164ee5c8b9ea8d42eb6d401e3eba76515bab47297b9c8543447a389c5"
+  },
+  "subtitles.entity.witch.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "ad8a2b6a6146d66592711af974023896634d7796ac4545907404a22e57586d09"
+  },
+  "subtitles.entity.wither_skeleton.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "1a4fbba950001253dbfd4f47d8b8999fc3f6d90ed7918cb5377990dcbff06d5c"
+  },
+  "subtitles.entity.wither.ambient": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "0e607b52a2f27996137ca06c01cc840a59e493ffa9c59961cbb8a133af353cd7"
+  },
+  "subtitles.entity.wither.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "231cafbadd3d6fc58dae89a923f0c56306ffabe6241fee5c9d345477459a7043"
+  },
+  "subtitles.entity.wolf.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "3285b362da1feb6055a444b9cf156a387e46a45c391e48adabda3ed144fbb40e"
+  },
+  "subtitles.entity.zoglin.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "4df63a48ae597567b87676094e11bfc7c14bdb588de708db9ab8f04e2b7cba57"
+  },
+  "subtitles.entity.zombie_horse.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "af56d3a86871ac2093a66ad80fba72133c487a18a934dc3dfd66c372922fc694"
+  },
+  "subtitles.entity.zombie_nautilus.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "0bd7cb5a7a1d431ddd6f872826d0d9db050cc9d88d0d259e4218612fa20afe80"
+  },
+  "subtitles.entity.zombie_nautilus.hurt_land": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "0bd7cb5a7a1d431ddd6f872826d0d9db050cc9d88d0d259e4218612fa20afe80"
+  },
+  "subtitles.entity.zombie_villager.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "20c303cbcc8562a86ff5bce0a610907fc24d604be8b9ba853af89e895e36b12d"
+  },
+  "subtitles.entity.zombie.destroy_egg": {
+    "decision": "updated Marathi",
+    "english_sha256": "b3fa0cbe7ee8f9aa3c7251b1d10404f9db9064199545fa11eee0230afda14c8e"
+  },
+  "subtitles.entity.zombie.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "c5cede4f8751add4b006e959ada74c036ccd1f3b9086cc57e227f96bfa5bc2d9"
+  },
+  "subtitles.entity.zombified_piglin.hurt": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "fc2b81d0d86a9632c0fa4e363a93245327c0b01a893a77b2268235fbea8f1ac4"
+  },
+  "subtitles.item.armor.equip": {
+    "decision": "updated Marathi",
+    "english_sha256": "4facdae25b6c7a54f53b3f69764d0a33cf8824a847aaaebb7bb8a1dcf168eef3"
+  },
+  "subtitles.item.armor.equip_nautilus": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "9a82017987b5fd580e4ce35e9e8375e175c4c330ae257eda017da2046bbf108f"
+  },
+  "subtitles.item.armor.unequip_nautilus": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "4df0cecd46afbd062476b769d79340a0ab1914a9d793dba258695c5b7197f702"
+  },
+  "subtitles.item.axe.wax_off": {
+    "decision": "updated Marathi",
+    "english_sha256": "16ed77bd788ae39aa60f524fa13bd2c3c348a0b13ce05dc8749e726251e3c396"
+  },
+  "subtitles.item.brush.brushing.gravel.complete": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "6b15a6cc2b5c770e5047b71f1258de5c82dc1a69f0a05651c59eab86cd9ef5be"
+  },
+  "subtitles.item.brush.brushing.sand.complete": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "06c93501a0bc87686bde0bd38fe53bba6c7876bef3f38d4bdec7accd22b47ab0"
+  },
+  "subtitles.item.bucket.fill_axolotl": {
+    "decision": "updated Marathi",
+    "english_sha256": "acd9fb704674d21a2e09285c8fa2326e339097384df9f6be7126c247879a111d"
+  },
+  "subtitles.item.bucket.fill_fish": {
+    "decision": "updated Marathi",
+    "english_sha256": "1e0ec728f8eb1d90f9813b73050cfb932946fbbd507ad1ce0af695f6444a8a97"
+  },
+  "subtitles.item.bucket.fill_sulfur_cube": {
+    "decision": "updated Marathi",
+    "english_sha256": "ee84598cfaa36907a2628828c54678a4cc08ec967f1bbc683289696ee1f406e1"
+  },
+  "subtitles.item.bucket.fill_tadpole": {
+    "decision": "updated Marathi",
+    "english_sha256": "26e6f97e9163d27e6de9bad1747004828a0d1bcad07df703ca4d15b4de273ed3"
+  },
+  "subtitles.item.bundle.insert": {
+    "decision": "updated Marathi",
+    "english_sha256": "f3e670a667f62dc584f93e7991f7bb43e131d226a9694f3e437bdf18ccffbf9e"
+  },
+  "subtitles.item.bundle.insert_fail": {
+    "decision": "updated Marathi",
+    "english_sha256": "1ac12715245094c51e95e545f274c72e1a4516e059294f5815ce6f3828e11999"
+  },
+  "subtitles.item.bundle.remove_one": {
+    "decision": "updated Marathi",
+    "english_sha256": "0d1f9a2c2ecf2db6d0119be3d6cb9de4970ac4191ccd29552029f5805055563b"
+  },
+  "subtitles.item.crop.plant": {
+    "decision": "updated Marathi",
+    "english_sha256": "da05ec4f1e28f7c1484a437ad9dcb189f64be710acfd57aafb4cc864f7035814"
+  },
+  "subtitles.item.flintandsteel.use": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "b9e1a78a0588ad20183eeb9ae0ac4fcbd63b3f9e06ae019a9b718098a4c97bb4"
+  },
+  "subtitles.item.honeycomb.wax_on": {
+    "decision": "updated Marathi",
+    "english_sha256": "81415ec3d58781881e12ab654bce72fa36f52c40f6e14ebe4731d904c4807270"
+  },
+  "subtitles.item.lead.tied": {
+    "decision": "updated Marathi",
+    "english_sha256": "cb7a2268f85a3e0d2ef86faeff1039aeb67f0bf40827a4eac7f204945d5c2bcf"
+  },
+  "subtitles.item.lead.untied": {
+    "decision": "updated Marathi",
+    "english_sha256": "cadcd7e49aa21dcb7e18ee5edc988315a402a10a42ddf187dc6e8b7e85f709ca"
+  },
+  "subtitles.item.nautilus_saddle_equip": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "b5ed506c8f014b0cdf84d015d637cb03f0223bd4dd169c1d7bdb3f4e855353f6"
+  },
+  "subtitles.item.nautilus_saddle_underwater_equip": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "b5ed506c8f014b0cdf84d015d637cb03f0223bd4dd169c1d7bdb3f4e855353f6"
+  },
+  "subtitles.item.nether_wart.plant": {
+    "decision": "updated Marathi",
+    "english_sha256": "da05ec4f1e28f7c1484a437ad9dcb189f64be710acfd57aafb4cc864f7035814"
+  },
+  "subtitles.item.underwater_saddle.equip": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "b5ed506c8f014b0cdf84d015d637cb03f0223bd4dd169c1d7bdb3f4e855353f6"
+  },
+  "subtitles.ui.cartography_table.take_result": {
+    "decision": "updated Marathi",
+    "english_sha256": "601a4e91903e9b35aec9680b66c8c2348df674a4b4852b59104c3be764be82f9"
+  },
+  "subtitles.ui.hud.bubble_pop": {
+    "decision": "updated Marathi",
+    "english_sha256": "505de41dc389ce3f2be3600059bcb204386dd5b0465a89b064fbb4a3613321bc"
+  },
+  "subtitles.ui.loom.take_result": {
+    "decision": "updated Marathi",
+    "english_sha256": "1f02e8bcb73ef0b073e2774dd0d676671445224809b0177264901e4c5f4af387"
+  },
+  "subtitles.ui.stonecutter.take_result": {
+    "decision": "updated Marathi",
+    "english_sha256": "067215f45fe864ad7ed05f4f05f1baa7bb0602d481414a46babd7d17c4e93142"
+  },
+  "telemetry.event.world_loaded.description": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "f16513acb82b208f1ccec0487bc8b5220d642667b2c6857301e96df4f831f1b4"
+  },
+  "test.error.invalid_block_type": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "d84993774435e126a26d2ba6dae79393ad4d814afda128aa898be2891b5af855"
+  },
+  "test.error.sequence.invalid_tick": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "e3de7567adf4b25e7da2f66cc5cc9c2d9bb667eb459ee1eead6f8bd99bc67fab"
+  },
+  "test.error.wrong_block_entity": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "fc4bb9f7547e2140d4f07eca45a2eb6c6fb8aad1a4f020bd95054250930aa194"
+  },
+  "test.player.coordinates": {
+    "decision": "updated Marathi",
+    "english_sha256": "8605da03739c7c08adb044a0b854133ecc1c374cb207499e8fb175b42967203c"
+  },
+  "test.run.coordinates": {
+    "decision": "updated Marathi",
+    "english_sha256": "90fa2fe4abf835531c9064724a043f7a8afda47ead4939c9c8ee73ba9f8fffc7"
+  },
+  "title.multiplayer.other": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "e4014890cd87accac4f993a1e30a69a517ff104f09d484e0ffd401a2c9943534"
+  },
+  "tutorial.bundleInsert.description": {
+    "decision": "retained Marathi after checking the English wording change",
+    "english_sha256": "57453f377af78b2b8d84c908cf0ed1ab7d841f9f5aba91d6b32b1a90fb842383"
+  }
+}

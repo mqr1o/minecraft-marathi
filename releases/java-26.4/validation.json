@@ -1,0 +1,32 @@
+{
+  "version": "26.4",
+  "date": "2026-12-09",
+  "entries": 8805,
+  "missing": 0,
+  "extra": 0,
+  "technical_checks": "passed",
+  "placeholder_errors": 0,
+  "newline_errors": 0,
+  "source_empty_entries": [
+    "potion.potency.0",
+    "selectWorld.gameMode.spectator.line2"
+  ],
+  "english_sha256": "926c80e09323490ccf0388dbb6a29c3805927b07b21ec368b5bc5613aaaabdce",
+  "translation_sha256": "784382cebc4b5b8ff2312360e51b0c5d6a263810ed438251c11023a6bd840a7c",
+  "reviewed_initial_draft_entries": 3995,
+  "reviewed_initial_entries_carried_verbatim": 3992,
+  "display_words": 5098,
+  "review_note": "Translation and Marathi review credited to Aansh Bali and his mother. The initial reviewed reference has 3,995 entries; all 3,992 surviving entries are unchanged in Java 26.4.",
+  "runtime_test": {
+    "mode": "Isolated Java 26.4 demo on macOS / Apple M4 / Java 25; no paid account login used",
+    "standard_pack": "loaded successfully; visual check found separated Devanagari parts and misplaced vowel marks",
+    "readable_companion": "loaded successfully; title menu, pause menu, credits menu and demo-world HUD visually inspected with joined Marathi words",
+    "scope_limit": "Smoke test only. Realms/multiplayer, every game screen, accessibility and Marathi search have not passed functional testing. Dynamic/player-written Marathi is not shaped by the companion.",
+    "evidence": [
+      "screenshots/standard-title.png",
+      "screenshots/readable-title.png",
+      "screenshots/readable-pause.png"
+    ]
+  },
+  "official_submission": "not sent; no Mojang/Crowdin acceptance claimed"
+}
